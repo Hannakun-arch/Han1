@@ -1,0 +1,19 @@
+{
+ "metadata":{
+  "author":"Hannakun",
+  "description":"TXT source"
+ },
+ "data":[
+  {
+   "name":"TXT Source",
+   "author":"Hannakun",
+   "path":"https://raw.githubusercontent.com/Hannakun-arch/Han1/main/txtsource-plugin.zip",
+   "version":1,
+   "source":"http://23.225.162.18/",
+   "icon":"https://raw.githubusercontent.com/Hannakun-arch/Han1/main/icon.png",
+   "description":"TXT web",
+   "type":"chinese_novel",
+   "locale":"zh-CN"
+  }
+ ]
+}
